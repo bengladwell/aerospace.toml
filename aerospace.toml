@@ -67,12 +67,12 @@ run = 'layout floating'
 #                 See:
 #                 https://nikitabobko.github.io/AeroSpace/guide#assign-workspaces-to-monitors
 [gaps]
-    inner.horizontal = 20
-    inner.vertical =   20
-    outer.left =       40
-    outer.bottom =     40
-    outer.top =        40
-    outer.right =      40
+    inner.horizontal = [ { monitor."built-in" = 10 }, 20 ]
+    inner.vertical =   [ { monitor."built-in" = 10 }, 20 ]
+    outer.left =       [ { monitor."built-in" = 10 }, 40 ]
+    outer.bottom =     [ { monitor."built-in" = 10 }, 40 ]
+    outer.top =        [ { monitor."built-in" = 10 }, 40 ]
+    outer.right =      [ { monitor."built-in" = 10 }, 40 ]
 
 # 'main' binding mode declaration
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
